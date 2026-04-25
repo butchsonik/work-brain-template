@@ -1,0 +1,69 @@
+# Forbidden-term glossary for the work-brain mirror airlock.
+#
+# One pattern per line. Lines starting with # are comments; blank lines ignored.
+# Default: case-insensitive substring match.
+# Prefix with `re:` to use a case-insensitive regex instead.
+#
+# Any match in a file under public/ HARD-FAILS the export.
+# This is the safety net, not the primary gate — the primary gate is the
+# writing discipline of only putting generalized content under public/.
+#
+# Maintenance policy:
+# - Add new colleagues, customers, codenames PROACTIVELY when they appear in
+#   conversation. Gaps in glossary = accidental leaks.
+# - Only full names. Bare first names false-positive on common words.
+# - Do not remove a term without a clear reason logged in commit history.
+
+# ============================================================
+# Customers / clients
+# ============================================================
+# Add your top customers here. One per line.
+# Example:
+# Acme Corp
+# Initech
+
+# ============================================================
+# Employer name (bare; add domain variants below)
+# ============================================================
+# Example:
+# YourEmployer
+
+# ============================================================
+# Acquired / parent / subsidiary brands
+# ============================================================
+# Example:
+# AcquiredBrandName
+# ParentCompanyName
+
+# ============================================================
+# Internal codenames, project names, repo names
+# ============================================================
+# Example:
+# Lazarus
+# Tungsten
+# project-phoenix
+
+# ============================================================
+# Colleague full names
+# ============================================================
+# Example:
+# Jane Doe
+# John Smith
+# (Add anyone whose name appearing publicly would be a problem)
+
+# ============================================================
+# Revenue / cost figures and scale claims that pin to your employer
+# ============================================================
+# Example regexes:
+# re:\$\s*\d+\s*K\s*/\s*mo
+# re:\$\s*\d+\s*M\b
+# re:\b\d{2,3}\s*M\s*lives\b
+
+# ============================================================
+# Phrases that strongly imply employer-specific detail
+# ============================================================
+# Example:
+# our cloud spend
+# our baseline
+# our target
+# our customer list
