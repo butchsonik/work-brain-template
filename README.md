@@ -1,6 +1,6 @@
 # Work Brain — Template
 
-**A Karpathy-style LLM wiki for professional knowledge — personal research, learning, and reference for senior IC work.**
+**A Karpathy-style LLM wiki for professional knowledge — personal research, learning, and reference for PM work.**
 
 *Maintained by [your name] + Claude*
 *Bootstrapped: YYYY-MM-DD*
@@ -11,7 +11,7 @@
 
 ## What this wiki is for
 
-Your professional knowledge: concepts, entities, sources, projects, decisions, and lessons learned in your senior IC role. A compounding second brain that accumulates learning over time.
+Your professional knowledge: concepts, entities, sources, projects, decisions, and lessons learned in your PM role. A compounding second brain that accumulates learning over time.
 
 This wiki has a downstream consumer: a future agent that may answer questions on your behalf, draft Slack/email replies in your voice, summarize meetings — backed by this wiki and (eventually) a separate voice corpus. The quality bar for every note is: **could an agent synthesize a good answer from this content?**
 
